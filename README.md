@@ -85,7 +85,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Auto not interested](#auto-not-interested) | Skips the reason popup and auto-submits when tapping Not Interested. |  |
+| [Auto not interested](#auto-not-interested) | Answers the Reels Not Interested popup with "Not interested in this topic". |  |
 | [Bypass signature check](#bypass-signature-check) |  |  |
 | [Disable analytics](#disable-analytics) | Blocks analytics requests sent to Instagram and Facebook servers. |  |
 | [Disable screenshot detection](#disable-screenshot-detection) | Disables screenshot detection in direct messages and stories. |  |
