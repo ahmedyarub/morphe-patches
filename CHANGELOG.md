@@ -1,3 +1,9 @@
+## [1.30.0-dev.1](https://github.com/ahmedyarub/morphe-patches/compare/v1.29.1...v1.30.0-dev.1) (2026-12-01)
+
+### ✨ New Features
+
+* **X:** Support 12.48.0 ([29dc5a7](https://github.com/ahmedyarub/morphe-patches/commit/29dc5a700660eb4a957285f973d6622fe16adad3))
+
 ## [1.29.1](https://github.com/ahmedyarub/morphe-patches/compare/v1.29.0...v1.29.1) (2026-11-30)
 
 ### 🐛 Bug Fixes
