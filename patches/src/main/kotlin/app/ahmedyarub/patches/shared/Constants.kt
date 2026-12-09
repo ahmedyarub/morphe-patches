@@ -135,6 +135,9 @@ internal object Constants {
             AppTarget(
                 version = "12.48.1-prod.01"
             ),
+            AppTarget(
+                version = "12.49.0-prod.01"
+            ),
         )
     )
 }
