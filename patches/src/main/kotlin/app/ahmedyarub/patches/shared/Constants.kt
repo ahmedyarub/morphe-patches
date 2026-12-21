@@ -45,7 +45,7 @@ internal object Constants {
         appIconColor = 0xE1306C,
         targets = listOf(
             AppTarget(
-                version = "459.1.0.56.68"
+                version = "460.0.0.45.74"
             )
         )
     )
