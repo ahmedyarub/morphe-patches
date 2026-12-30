@@ -3,7 +3,7 @@ morphe-patcher = "2.0.1"
 #noinspection GradleDependency
 smali = "4220ae75f7"
 gson = "2.15.0"
-morphe-patches-library = "2.0.0"
+morphe-patches-library = "2.3.1"
 annotation = "1.11.0"
 appcompat = "1.8.0"
 junit = "6.1.3"
